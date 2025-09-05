@@ -1,0 +1,45 @@
+# Terraform-specific files
+
+# Local Terraform state files
+*.tfstate
+*.tfstate.*.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Ignore the .terraform directory, which contains provider plugins and modules
+.terraform/
+
+# Ignore plan files, which may contain sensitive information
+*.tfplan
+*.tfplan.binary
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore sensitive variable files.
+# Use a common naming convention for secret variables, like *.secret.tfvars
+# or terraform.tfvars.secret, and add them here.
+# NEVER commit files with production secrets.
+*.secret.tfvars
+*.tfvars.secret
+secrets.tfvars
+personal.auto.tfvars
+
+# Ignore Terraform log files
+terraform.log
+*.log
+
+
+# IDE / Editor specific files
+.vscode/
+.idea/
+
+# OS-specific files
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db

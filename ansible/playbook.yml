@@ -1,0 +1,10 @@
+# ansible/playbook.yml
+---
+- hosts: all
+  become: yes  # Run commands as root (sudo)
+  tasks:
+    - name: Update apt cache and install nginx
+      apt:
+        name: nginx
+        state: latest
+        update_cache: yes
